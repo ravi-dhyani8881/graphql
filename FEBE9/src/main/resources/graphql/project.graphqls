@@ -3,11 +3,12 @@ extend type Query {
 }
 
 type projectResponse {
-  data: [Data]
+  data: [Recordsproject]
   pagination: Pagination
+  advanced: [Advanced]
 }
      
-type Data {
+type Recordsproject {
 ID: String
 name: String
 description: String

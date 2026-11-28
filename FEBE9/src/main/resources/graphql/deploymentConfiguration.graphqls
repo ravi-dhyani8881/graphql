@@ -3,11 +3,12 @@ extend type Query {
 }
 
 type deploymentConfigurationResponse {
-  data: [Data]
+  data: [RecordsdeploymentConfiguration]
   pagination: Pagination
+  advanced: [Advanced]
 }
      
-type Data {
+type RecordsdeploymentConfiguration {
 ID: String
 configurationId: String
 replicaCount: String

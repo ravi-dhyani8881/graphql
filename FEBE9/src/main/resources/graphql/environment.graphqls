@@ -3,11 +3,12 @@ extend type Query {
 }
 
 type environmentResponse {
-  data: [Data]
+  data: [Recordsenvironment]
   pagination: Pagination
+  advanced: [Advanced]
 }
      
-type Data {
+type Recordsenvironment {
 ID: String
 orgId: String
 subOrgId: String

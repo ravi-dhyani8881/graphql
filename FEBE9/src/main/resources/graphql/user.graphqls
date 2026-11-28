@@ -3,11 +3,12 @@ extend type Query {
 }
 
 type userResponse {
-  data: [Data]
+  data: [Recordsuser]
   pagination: Pagination
+  advanced: [Advanced]
 }
      
-type Data {
+type Recordsuser {
 ID: String
 email: String
 firstName: String

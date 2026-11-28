@@ -3,11 +3,12 @@ extend type Query {
 }
 
 type publishLogResponse {
-  data: [Data]
+  data: [RecordspublishLog]
   pagination: Pagination
+  advanced: [Advanced]
 }
      
-type Data {
+type RecordspublishLog {
 ID: String
 endpointType: String
 orgId: String

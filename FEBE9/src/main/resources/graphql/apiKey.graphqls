@@ -3,11 +3,12 @@ extend type Query {
 }
 
 type apiKeyResponse {
-  data: [Data]
+  data: [RecordsapiKey]
   pagination: Pagination
+  advanced: [Advanced]
 }
      
-type Data {
+type RecordsapiKey {
 ID: String
 userId: String
 apiKey: String

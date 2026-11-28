@@ -3,11 +3,12 @@ extend type Query {
 }
 
 type invitationResponse {
-  data: [Data]
+  data: [Recordsinvitation]
   pagination: Pagination
+  advanced: [Advanced]
 }
      
-type Data {
+type Recordsinvitation {
 ID: String
 email: String
 orgId: String

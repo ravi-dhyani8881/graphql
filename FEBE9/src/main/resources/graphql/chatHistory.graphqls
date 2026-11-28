@@ -3,14 +3,17 @@ extend type Query {
 }
 
 type chatHistoryResponse {
-  data: [Data]
+  data: [RecordschatHistory]
   pagination: Pagination
+  advanced: [Advanced]
 }
      
-type Data {
+type RecordschatHistory {
 ID: String
 userId: String
-messages: String
+projectId: String
+role: String
+message: String
 createdAt: String
 updatedAt: String
 

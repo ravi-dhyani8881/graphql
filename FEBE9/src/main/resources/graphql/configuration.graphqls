@@ -3,11 +3,12 @@ extend type Query {
 }
 
 type configurationResponse {
-  data: [Data]
+  data: [Recordsconfiguration]
   pagination: Pagination
+  advanced: [Advanced]
 }
      
-type Data {
+type Recordsconfiguration {
 ID: String
 replicaSize: String
 createdAt: String

@@ -3,11 +3,12 @@ extend type Query {
 }
 
 type earlyAccessResponse {
-  data: [Data]
+  data: [RecordsearlyAccess]
   pagination: Pagination
+  advanced: [Advanced]
 }
      
-type Data {
+type RecordsearlyAccess {
 ID: String
 firstName: String
 lastName: String
