@@ -1,26 +1,26 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: springboot-ingress-aab78344-2df7-4bd1-9184-440b5cd6744e
+  name: springboot-ingress-7512dedf-449c-4ca2-8d72-f12306c37e04
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: springboot-app-aab78344-2df7-4bd1-9184-440b5cd6744e
+    app: springboot-app-7512dedf-449c-4ca2-8d72-f12306c37e04
 spec:
   ingressClassName: nginx
   rules:
-    - host: bankrule-8qoh6f.o1btew.us-east-2.febe.kbs
+    - host: bankrule-zwd8ez.nxf86u.us-east-2.febe.kbs
       http:
         paths:
           - backend:
               service:
-                name: springboot-service-aab78344-2df7-4bd1-9184-440b5cd6744e
+                name: springboot-service-7512dedf-449c-4ca2-8d72-f12306c37e04
                 port:
                   number: 80
             path: /graphiql
             pathType: Prefix
           - backend:
               service:
-                name: springboot-service-aab78344-2df7-4bd1-9184-440b5cd6744e
+                name: springboot-service-7512dedf-449c-4ca2-8d72-f12306c37e04
                 port:
                   number: 80
             path: /graphql
