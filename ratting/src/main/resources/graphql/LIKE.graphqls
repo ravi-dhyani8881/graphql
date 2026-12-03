@@ -1,0 +1,19 @@
+extend type Query {
+ findLIKEByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String): LIKEResponse
+}
+
+type LIKEResponse {
+  data: [RecordsLIKE]
+  pagination: Pagination
+  advanced: [Advanced]
+}
+     
+type RecordsLIKE {
+id: String
+review_id: String
+user_id: String
+created_at: String
+
+    findReviewsByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): ReviewsResponse
+    findUserByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): UserResponse
+}

@@ -1,0 +1,19 @@
+extend type Query {
+ findMark_helpfullByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String): Mark_helpfullResponse
+}
+
+type Mark_helpfullResponse {
+  data: [RecordsMark_helpfull]
+  pagination: Pagination
+  advanced: [Advanced]
+}
+     
+type RecordsMark_helpfull {
+id: String
+review_id: String
+user_id: String
+created_at: String
+
+    findReviewsByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): ReviewsResponse
+    findUserByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): UserResponse
+}

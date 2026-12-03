@@ -1,0 +1,22 @@
+extend type Query {
+ findReplyByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String): ReplyResponse
+}
+
+type ReplyResponse {
+  data: [RecordsReply]
+  pagination: Pagination
+  advanced: [Advanced]
+}
+     
+type RecordsReply {
+id: String
+review_id: String
+parent_reply_id: String
+user_id: String
+comment: String
+created_at: String
+
+    findReviewsByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): ReviewsResponse
+    findReplyByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): ReplyResponse
+    findUserByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): UserResponse
+}

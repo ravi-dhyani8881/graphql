@@ -1,0 +1,22 @@
+extend type Query {
+ findUserByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String): UserResponse
+}
+
+type UserResponse {
+  data: [RecordsUser]
+  pagination: Pagination
+  advanced: [Advanced]
+}
+     
+type RecordsUser {
+id: String
+username: String
+email: String
+created_at: String
+
+    findReviewsByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): ReviewsResponse
+    findLIKEByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): LIKEResponse
+    findDislikeByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): DislikeResponse
+    findMark_helpfullByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): Mark_helpfullResponse
+    findReplyByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): ReplyResponse
+}
