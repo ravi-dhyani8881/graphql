@@ -1,0 +1,15 @@
+extend type Query {
+ findcommonByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String): commonResponse
+}
+
+type commonResponse {
+  data: [Recordscommon]
+  pagination: Pagination
+  advanced: [Advanced]
+}
+     
+type Recordscommon {
+ID: String
+area: String
+
+}
