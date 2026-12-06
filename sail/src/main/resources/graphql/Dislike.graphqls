@@ -1,0 +1,19 @@
+extend type Query {
+ findDislikeByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String): DislikeResponse
+}
+
+type DislikeResponse {
+  data: [RecordsDislike]
+  pagination: Pagination
+  advanced: [Advanced]
+}
+     
+type RecordsDislike {
+id: String
+review_id: String
+user_id: String
+created_at: String
+
+    findReviewsByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): ReviewsResponse
+    findUserByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): UserResponse
+}

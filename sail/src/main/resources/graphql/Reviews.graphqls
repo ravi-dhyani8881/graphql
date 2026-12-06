@@ -1,0 +1,25 @@
+extend type Query {
+ findReviewsByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String): ReviewsResponse
+}
+
+type ReviewsResponse {
+  data: [RecordsReviews]
+  pagination: Pagination
+  advanced: [Advanced]
+}
+     
+type RecordsReviews {
+id: String
+content_id: String
+user_id: String
+rating: String
+comment: String
+created_at: String
+
+    findContentByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): ContentResponse
+    findUserByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): UserResponse
+    findLIKEByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): LIKEResponse
+    findDislikeByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): DislikeResponse
+    findMark_helpfullByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): Mark_helpfullResponse
+    findReplyByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): ReplyResponse
+}
