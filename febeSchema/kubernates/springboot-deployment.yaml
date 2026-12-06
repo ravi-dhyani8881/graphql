@@ -1,20 +1,20 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: springboot-app-01a49cff-0bf5-4ef8-8b62-696169631510
+  name: springboot-app-60756a31-2c15-4084-a3fa-c4fe011a9b59
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: springboot-app-01a49cff-0bf5-4ef8-8b62-696169631510
+      app: springboot-app-60756a31-2c15-4084-a3fa-c4fe011a9b59
   template:
     metadata:
       labels:
-        app: springboot-app-01a49cff-0bf5-4ef8-8b62-696169631510
+        app: springboot-app-60756a31-2c15-4084-a3fa-c4fe011a9b59
     spec:
       containers:
       - name: springboot
-        image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-e6dff08c-db08-4a9b-bad3-2daf13f482db-graph:1.0.0
+        image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-e6dff08c-db08-4a9b-bad3-2daf13f482db-graph:2.0.0
         ports:
         - containerPort: 8081
