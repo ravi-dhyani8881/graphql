@@ -10,6 +10,7 @@ type reviewResponse {
      
 type Recordsreview {
 ID: String
+ratting: String
 contentId: String
 userId: String
 createdAt: String
