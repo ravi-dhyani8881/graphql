@@ -11,8 +11,8 @@ type contentResponse {
 type Recordscontent {
 ID: String
 contentdesc: String
-createdDate: String
-updatedDate: String
+createdAt: String
+updatedAt: String
 
     findreviewByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): reviewResponse
     findlikeByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): likeResponse

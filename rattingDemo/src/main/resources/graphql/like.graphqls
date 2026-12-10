@@ -13,8 +13,8 @@ ID: String
 reviewId: String
 userId: String
 contentId: String
-createdDate: String
-updatedDate: String
+createdAt: String
+updatedAt: String
 
     findreviewByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): reviewResponse
     findcontentByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): contentResponse

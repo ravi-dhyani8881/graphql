@@ -13,6 +13,8 @@ ID: String
 reviewId: String
 userId: String
 contentId: String
+createdAt: String
+updateAt: String
 
     findcontentByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): contentResponse
     finduserByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): userResponse

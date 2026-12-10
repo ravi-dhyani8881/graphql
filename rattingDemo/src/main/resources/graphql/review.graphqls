@@ -12,8 +12,8 @@ type Recordsreview {
 ID: String
 contentId: String
 userId: String
-createdDate: String
-updatedDate: String
+createdAt: String
+updatedAt: String
 
     findcontentByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): contentResponse
     finduserByQuery(query: String, start: String, rows: String, filterField: String, filterQuery: [String], sort: String, advanceField: String, advanceQuery: String, advance: String ): userResponse
