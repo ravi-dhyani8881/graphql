@@ -18,6 +18,7 @@ import com.spring.graph.Model.Recordscontent;
   import com.spring.graph.QueryResolver.helpfullResponseTemplate;
   import com.spring.graph.QueryResolver.dislikeResponseTemplate;
   import com.spring.graph.QueryResolver.replyResponseTemplate;
+  import com.spring.graph.QueryResolver.userResponseTemplate;
 
 
 @Controller
@@ -127,6 +128,25 @@ public class contentController {
     String query2 = QueryUtils.replaceTokens(query, content);  
     String token = env.getGraphQlContext().get("token");	
     return genericQueryResolver.findreplyByQuery(query2, start, rows, filterField, filterQuery, sort, advanceField, advanceQuery, advance, token);
+  }
+  @SchemaMapping
+  public userResponseTemplate finduserByQuery(
+    Recordscontent content,
+    @Argument String query,
+    @Argument String start,
+    @Argument String rows,
+    @Argument String filterField,
+    @Argument List<String> filterQuery,
+    @Argument String sort,
+    @Argument String advanceField,
+    @Argument String advanceQuery,
+    @Argument String advance,
+    DataFetchingEnvironment env
+    
+  ) throws Exception {
+    String query2 = QueryUtils.replaceTokens(query, content);  
+    String token = env.getGraphQlContext().get("token");	
+    return genericQueryResolver.finduserByQuery(query2, start, rows, filterField, filterQuery, sort, advanceField, advanceQuery, advance, token);
   }
 
 }
