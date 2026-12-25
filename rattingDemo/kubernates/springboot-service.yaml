@@ -1,11 +1,11 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: springboot-service-5f8671ba-8fdc-4225-a726-fb77a293d5d2
+  name: springboot-service-689cad4b-87e5-4c99-9879-ab858849fa41
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
 spec:
   selector:
-    app: springboot-app-5f8671ba-8fdc-4225-a726-fb77a293d5d2
+    app: springboot-app-689cad4b-87e5-4c99-9879-ab858849fa41
   ports:
     - protocol: TCP
       port: 80
