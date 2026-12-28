@@ -1,11 +1,11 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: springboot-ingress-8d524267-9577-41d5-9415-e4006d399565
+  name: springboot-ingress-3706be50-3f73-4cab-93bf-41d44682325b
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: springboot-app-8d524267-9577-41d5-9415-e4006d399565
-    version-id: 8d524267-9577-41d5-9415-e4006d399565
+    app: springboot-app-3706be50-3f73-4cab-93bf-41d44682325b
+    version-id: 3706be50-3f73-4cab-93bf-41d44682325b
   annotations:
     nginx.ingress.kubernetes.io/use-regex: "true"
     nginx.ingress.kubernetes.io/rewrite-target: $1$2$3
@@ -15,10 +15,10 @@ spec:
     - host: api.febecloud.com
       http:
         paths:
-          - path: /8d524267-9577-41d5-9415-e4006d399565(/graphiql|/graphql)(/|$)(.*)
+          - path: /3706be50-3f73-4cab-93bf-41d44682325b(/graphiql|/graphql)(/|$)(.*)
             pathType: ImplementationSpecific
             backend:
               service:
-                name: springboot-service-8d524267-9577-41d5-9415-e4006d399565
+                name: springboot-service-3706be50-3f73-4cab-93bf-41d44682325b
                 port:
                   number: 80
