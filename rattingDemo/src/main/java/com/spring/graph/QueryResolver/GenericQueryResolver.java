@@ -36,7 +36,7 @@ public class GenericQueryResolver {
 									.collect(Collectors.joining("&"));
 						}
 
-			String url = "http://localhost:8080/api/content?"
+	/**		String url = "http://localhost:8080/api/content?"
 		            + "query=" + query
 		            + "&start=" + start
 		            + "&rows=" + rows
@@ -46,8 +46,8 @@ public class GenericQueryResolver {
 		            + "&advanceField=" + advanceField
 		            + "&advanceQuery=" + advanceQuery
 		            + "&advance=" + advance;				
-  
-		//	String url="http://rest-service-fe6c6c38-101a-4988-86ef-e397a48b16aa:80/"+toPascalCase("content")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
+  **/
+			String url="http://rest-service-2e40fb39-dc11-4d16-94ff-14ec41ac79a9:80/"+toPascalCase("content")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
 		    ParameterizedTypeReference<contentResponseTemplate> responseType =
 	                new ParameterizedTypeReference<contentResponseTemplate>() {};
 
@@ -71,7 +71,7 @@ public class GenericQueryResolver {
 									.collect(Collectors.joining("&"));
 						}
 
-			String url = "http://localhost:8080/api/user?"
+	/**		String url = "http://localhost:8080/api/user?"
 		            + "query=" + query
 		            + "&start=" + start
 		            + "&rows=" + rows
@@ -81,8 +81,8 @@ public class GenericQueryResolver {
 		            + "&advanceField=" + advanceField
 		            + "&advanceQuery=" + advanceQuery
 		            + "&advance=" + advance;				
-  
-		//	String url="http://rest-service-fe6c6c38-101a-4988-86ef-e397a48b16aa:80/"+toPascalCase("user")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
+  **/
+			String url="http://rest-service-2e40fb39-dc11-4d16-94ff-14ec41ac79a9:80/"+toPascalCase("user")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
 		    ParameterizedTypeReference<userResponseTemplate> responseType =
 	                new ParameterizedTypeReference<userResponseTemplate>() {};
 
@@ -106,7 +106,7 @@ public class GenericQueryResolver {
 									.collect(Collectors.joining("&"));
 						}
 
-			String url = "http://localhost:8080/api/review?"
+	/**		String url = "http://localhost:8080/api/review?"
 		            + "query=" + query
 		            + "&start=" + start
 		            + "&rows=" + rows
@@ -116,8 +116,8 @@ public class GenericQueryResolver {
 		            + "&advanceField=" + advanceField
 		            + "&advanceQuery=" + advanceQuery
 		            + "&advance=" + advance;				
-  
-		//	String url="http://rest-service-fe6c6c38-101a-4988-86ef-e397a48b16aa:80/"+toPascalCase("review")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
+  **/
+			String url="http://rest-service-2e40fb39-dc11-4d16-94ff-14ec41ac79a9:80/"+toPascalCase("review")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
 		    ParameterizedTypeReference<reviewResponseTemplate> responseType =
 	                new ParameterizedTypeReference<reviewResponseTemplate>() {};
 
@@ -141,7 +141,7 @@ public class GenericQueryResolver {
 									.collect(Collectors.joining("&"));
 						}
 
-			String url = "http://localhost:8080/api/like?"
+	/**		String url = "http://localhost:8080/api/like?"
 		            + "query=" + query
 		            + "&start=" + start
 		            + "&rows=" + rows
@@ -151,8 +151,8 @@ public class GenericQueryResolver {
 		            + "&advanceField=" + advanceField
 		            + "&advanceQuery=" + advanceQuery
 		            + "&advance=" + advance;				
-  
-		//	String url="http://rest-service-fe6c6c38-101a-4988-86ef-e397a48b16aa:80/"+toPascalCase("like")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
+  **/
+			String url="http://rest-service-2e40fb39-dc11-4d16-94ff-14ec41ac79a9:80/"+toPascalCase("like")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
 		    ParameterizedTypeReference<likeResponseTemplate> responseType =
 	                new ParameterizedTypeReference<likeResponseTemplate>() {};
 
@@ -176,7 +176,7 @@ public class GenericQueryResolver {
 									.collect(Collectors.joining("&"));
 						}
 
-			String url = "http://localhost:8080/api/helpfull?"
+	/**		String url = "http://localhost:8080/api/helpfull?"
 		            + "query=" + query
 		            + "&start=" + start
 		            + "&rows=" + rows
@@ -186,8 +186,8 @@ public class GenericQueryResolver {
 		            + "&advanceField=" + advanceField
 		            + "&advanceQuery=" + advanceQuery
 		            + "&advance=" + advance;				
-  
-		//	String url="http://rest-service-fe6c6c38-101a-4988-86ef-e397a48b16aa:80/"+toPascalCase("helpfull")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
+  **/
+			String url="http://rest-service-2e40fb39-dc11-4d16-94ff-14ec41ac79a9:80/"+toPascalCase("helpfull")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
 		    ParameterizedTypeReference<helpfullResponseTemplate> responseType =
 	                new ParameterizedTypeReference<helpfullResponseTemplate>() {};
 
@@ -211,7 +211,7 @@ public class GenericQueryResolver {
 									.collect(Collectors.joining("&"));
 						}
 
-			String url = "http://localhost:8080/api/dislike?"
+	/**		String url = "http://localhost:8080/api/dislike?"
 		            + "query=" + query
 		            + "&start=" + start
 		            + "&rows=" + rows
@@ -221,8 +221,8 @@ public class GenericQueryResolver {
 		            + "&advanceField=" + advanceField
 		            + "&advanceQuery=" + advanceQuery
 		            + "&advance=" + advance;				
-  
-		//	String url="http://rest-service-fe6c6c38-101a-4988-86ef-e397a48b16aa:80/"+toPascalCase("dislike")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
+  **/
+			String url="http://rest-service-2e40fb39-dc11-4d16-94ff-14ec41ac79a9:80/"+toPascalCase("dislike")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
 		    ParameterizedTypeReference<dislikeResponseTemplate> responseType =
 	                new ParameterizedTypeReference<dislikeResponseTemplate>() {};
 
@@ -246,7 +246,7 @@ public class GenericQueryResolver {
 									.collect(Collectors.joining("&"));
 						}
 
-			String url = "http://localhost:8080/api/reply?"
+	/**		String url = "http://localhost:8080/api/reply?"
 		            + "query=" + query
 		            + "&start=" + start
 		            + "&rows=" + rows
@@ -256,8 +256,8 @@ public class GenericQueryResolver {
 		            + "&advanceField=" + advanceField
 		            + "&advanceQuery=" + advanceQuery
 		            + "&advance=" + advance;				
-  
-		//	String url="http://rest-service-fe6c6c38-101a-4988-86ef-e397a48b16aa:80/"+toPascalCase("reply")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
+  **/
+			String url="http://rest-service-2e40fb39-dc11-4d16-94ff-14ec41ac79a9:80/"+toPascalCase("reply")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
 		    ParameterizedTypeReference<replyResponseTemplate> responseType =
 	                new ParameterizedTypeReference<replyResponseTemplate>() {};
 
@@ -281,7 +281,7 @@ public class GenericQueryResolver {
 									.collect(Collectors.joining("&"));
 						}
 
-			String url = "http://localhost:8080/api/ravi?"
+	/**		String url = "http://localhost:8080/api/ravi?"
 		            + "query=" + query
 		            + "&start=" + start
 		            + "&rows=" + rows
@@ -291,8 +291,8 @@ public class GenericQueryResolver {
 		            + "&advanceField=" + advanceField
 		            + "&advanceQuery=" + advanceQuery
 		            + "&advance=" + advance;				
-  
-		//	String url="http://rest-service-fe6c6c38-101a-4988-86ef-e397a48b16aa:80/"+toPascalCase("ravi")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
+  **/
+			String url="http://rest-service-2e40fb39-dc11-4d16-94ff-14ec41ac79a9:80/"+toPascalCase("ravi")+"/findByQuery?query="+query+"&start="+start+"&rows="+rows+"&filterField="+filterField+"&filterQuery="+filterQuery+"&sort="+sort+"&advanceField="+advanceField+"&advanceQuery="+advanceQuery+"&advance="+advance;
 		    ParameterizedTypeReference<raviResponseTemplate> responseType =
 	                new ParameterizedTypeReference<raviResponseTemplate>() {};
 
